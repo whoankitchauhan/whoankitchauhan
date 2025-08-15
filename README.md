@@ -87,7 +87,7 @@ I'm a Computer Science Engineering student passionate about building scalable we
   <img src="https://github-readme-stats.vercel.app/api?username=whoankitchauhan&show_icons=true&theme=default&count_private=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whoankitchauhan&layout=compact&theme=default&hide=html,scss,ejs" width="48%" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=whoankitchauhan&theme=default" alt="GitHub Streak" width="96%" />
+  <img src="https://streak-stats.demolab.com?user=whoankitchauhan&theme=default" alt="GitHub Streak" width="50%" />
 </p>
 
 ---
