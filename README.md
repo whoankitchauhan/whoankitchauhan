@@ -130,7 +130,7 @@ I'm a Computer Science undergrad specializing in AI, and I like building things 
 ## 🐍 Contribution Snake
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/whoankitchauhan/whoankitchauhan/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="95%" />
+<img src="https://raw.githubusercontent.com/whoankitchauhan/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="95%" />
 </p>
 
 <br>
