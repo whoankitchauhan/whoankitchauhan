@@ -1,157 +1,148 @@
-<h1 align="center">Hey, I'm Ankit 👋</h1>
-<h3 align="center">AI & LLM Systems · Backend Engineering · Problem Solver</h3>
-
 <p align="center">
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="800" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:312E81,100:06B6D4&height=220&section=header&text=Ankit%20Chauhan&fontSize=54&fontColor=F8FAFC&fontAlignY=36&desc=Software%20Engineering%20%E2%80%A2%20Applied%20AI%2FML%20%E2%80%A2%20Product%20Thinking&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Ankit Chauhan — software engineering, applied AI and product thinking" />
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=whoankitchauhan&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/whoankitchauhan?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
-<img src="https://img.shields.io/github/stars/whoankitchauhan?label=Stars&style=for-the-badge&color=0e75b6" alt="Stars" />
+  <strong>Computer Science & Engineering undergraduate · AI/ML specialization</strong><br />
+  Building practical software across backend systems, applied AI, and product workflows.
 </p>
 
 <p align="center">
-<a href="mailto:cse.ankitchauhan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/whoankitchauhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/u/whoankitchauhan/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-<a href="https://github.com/whoankitchauhan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:cse.ankitchauhan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ankit" /></a>
+  <a href="https://www.linkedin.com/in/workankitchauhan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://leetcode.com/u/whoankitchauhan/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile" /></a>
+  <a href="https://github.com/whoankitchauhan"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Building+practical+AI+%26+backend+systems;RAG+%7C+LLM+Engineering+%7C+System+Design;Depth+over+buzzwords.+Implementation+over+claims." alt="Typing SVG" />
+  <img src="https://img.shields.io/github/followers/whoankitchauhan?label=GitHub%20followers&style=flat-square&color=06B6D4" alt="GitHub followers" />
+  <img src="https://img.shields.io/badge/DSA-290%2B%20problems-F59E0B?style=flat-square" alt="290+ data structures and algorithms problems" />
+  <img src="https://img.shields.io/badge/Hackathons-8%2B%20competitions-8B5CF6?style=flat-square" alt="8+ hackathons and competitions" />
 </p>
 
-<br>
+> *Build. Break. Understand. Improve.*
 
-## 👨‍💻 About Me
+## About
 
-I'm a Computer Science undergrad specializing in AI, and I like building things that actually work end to end — not just prototypes. Most of my time goes into three areas: **retrieval-augmented systems**, **backend infrastructure**, and **understanding how things break under load**. I've spent time in a defense research lab exploring quantum algorithms, and in industry building RAG assistants and validating production APIs — but what I enjoy most is the part after the tutorial ends, where you have to actually make a design decision and live with it.
+I’m Ankit, a final-year B.Tech Computer Science and Engineering student at **Vivekananda Institute of Professional Studies – Technical Campus (VIPS-TC), GGSIPU**, specializing in **Artificial Intelligence and Machine Learning**. I enjoy taking a problem from its real-world requirements through design, implementation, testing, and iteration.
 
-> *"Depth over buzzwords. Implementation over claims. Understanding over memorization."*
+My work spans **backend engineering, AI/ML applications, data systems, and business/product analysis**. I’ve built APIs and database-backed features, explored retrieval and multi-step LLM workflows, and worked with business and QA teams to turn operational needs into clear, testable software requirements.
 
-<br>
+I value practical engineering: understand the constraints, make the behavior traceable, test edge cases, and be precise about what a system can—and cannot—do.
 
-## 🧭 What I'm Into
+## At a glance
+
+| | |
+|---|---|
+| **B.Tech CSE · AI/ML** | VIPS-TC, GGSIPU · 2024–2027 · **9.49/10 CGPA** |
+| **Diploma · Computer Science and Engineering** | DSEU · 2021–2024 · **9.48/10 CGPA** |
+| **Problem solving** | **290+** DSA problems across LeetCode, Coding Ninjas, and GeeksforGeeks |
+| **Competitions** | **8+** hackathons and technical competitions; multiple Top 5 / podium finishes |
+| **Leadership** | Class Representative for three consecutive years; hackathon team lead |
+
+## Journey
+
+| When | Milestone |
+|---|---|
+| **2021–2024** | Diploma in Computer Science and Engineering, Delhi Skill and Entrepreneurship University — **9.48/10**; Class Representative for three consecutive years. |
+| **2024–2027** | B.Tech in Computer Science and Engineering (AI/ML), VIPS-TC, GGSIPU — **9.49/10**. |
+| **May–July 2025** | **Software Developer Intern · Myforexeye Fintech** — developed Node.js/Express backend modules and REST APIs for React dashboards; worked with PostgreSQL, CRUD flows, validation, and error handling. |
+| **July–August 2026** | **Business & Product Analyst Intern · Holisol Logistics** — connected WMS/DMS workflows and business requirements with technical and QA teams. |
+
+### Selected work
+
+| Project | What it does |
+|---|---|
+| [**ORBIT 2.0**](https://github.com/whoankitchauhan/ORBIT-2.0) | Local-first shipment-claim and company-policy workflow demo with configurable rules, evidence checks, explainable outcomes, admin review, and an optional local Ollama assistant. Built with Python, Streamlit, and SQLite. **The public demo uses fictional records and does not connect to real companies or carriers.** |
+| [**ResearchFlowAI**](https://github.com/whoankitchauhan/ResearchFlowAI) | Multi-stage research workflow: web search → source reading → structured report → critical review. Includes a browser UI and terminal workflow, with source traceability. Python, FastAPI, LangChain, Groq, Tavily, and Beautiful Soup. |
+| [**VideoMind**](https://github.com/whoankitchauhan/VideoMind) | Turns audio/video sources into searchable transcripts, summaries, action items, decisions, and transcript-grounded Q&A. Uses local Whisper transcription, Mistral, Streamlit, and ChromaDB. |
+| [**LinkForge**](https://github.com/whoankitchauhan/LinkForge) | Full-stack URL management and analytics platform with authentication, QR codes, Redis caching, and optional RabbitMQ event processing. Node.js, Express, PostgreSQL, and Prisma. |
+| [**CacheCore**](https://github.com/whoankitchauhan/CacheCore) | Educational C++17 implementation of a thread-safe in-memory LRU cache with TTL expiry and hit/miss/eviction statistics—not a production Redis replacement. |
+| [**DSA-A2Z**](https://github.com/whoankitchauhan/DSA-A2Z) | C++ solutions and explanations documenting my data-structures-and-algorithms practice. |
+
+<details>
+  <summary><strong>More project work from my resume</strong></summary>
+
+  - **DocuMind** — modular document intelligence and RAG assistant: document ingestion, FAISS semantic retrieval, contextual Q&A, conversational memory, tool calling, guardrails, and LLM evaluation. *(Python, FastAPI, FAISS, Transformer models.)*
+  - **Voxora** — audio intelligence project for transcription, summarization, semantic retrieval, and contextual Q&A. *(Python, LangChain, Mistral AI, Whisper, ChromaDB, Streamlit.)*
+  - Browse more public work: [all repositories](https://github.com/whoankitchauhan?tab=repositories), including [Relay](https://github.com/whoankitchauhan/Relay), [ArogyaMitra](https://github.com/whoankitchauhan/ArogyaMitra), and [FinSight](https://github.com/whoankitchauhan/FinSight).
+</details>
+
+## Experience highlights
+
+**Holisol Logistics · Business & Product Analyst Intern**
+
+- Worked across Warehouse Management System (WMS) and Document Management System (DMS) workflows; translated business needs into technical requirements, process documentation, and actionable Jira tasks.
+- Validated **50+ REST API endpoints** with Postman and used SQL to verify **10K+ records**.
+- Created **15+ Jira tasks** with reproduction steps, expected behavior, and acceptance criteria; coordinated with development and QA.
+- Contributed to testing a RAG-based assistant using **100+ test queries**, including retrieval quality, conversational memory, and access-control scenarios.
+- Also supported client conversations, solution presentations, and pricing discussions.
+
+**Myforexeye Fintech · Software Developer Intern**
+
+- Built Node.js and Express backend modules and REST endpoints for React-based dashboards.
+- Worked with PostgreSQL schemas and SQL queries; implemented CRUD operations, input validation, and error handling.
+- Collaborated through Git workflows, sprint activities, debugging, and code reviews.
+
+## Skills
+
+<details>
+  <summary><strong>Full skills inventory</strong></summary>
+
+  - **Languages:** Python, C++, Java, JavaScript, TypeScript, SQL
+  - **Backend & web:** FastAPI, Flask, Node.js, Express.js, REST APIs, React, HTML, CSS, Tailwind CSS
+  - **AI/ML:** RAG, LLM integration, LangChain, agent orchestration, embeddings, semantic search, Transformer models, NLP, speech transcription, tool calling, guardrails, LLM evaluation
+  - **AI/data tools:** Groq, Mistral AI, Whisper, FAISS, ChromaDB
+  - **Databases:** PostgreSQL, MySQL, MongoDB, SQLite, Redis; SQL querying, CRUD, schema understanding, data validation
+  - **Engineering & infrastructure:** Git, GitHub, Docker, Linux, Postman, Streamlit, Vercel, Firebase
+  - **Business & product:** Client engagement, prospect outreach, product pitching, pricing discussions, requirements gathering, BRD/FRD, workflow analysis, stakeholder coordination, Jira, UAT, functional/API testing, defect tracking, KPI analysis, Agile/Scrum, SDLC
+  - **Tools & analysis:** Google Analytics, Excel, Figma, Visily
+  - **Computer science:** Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks, software engineering, distributed systems, cloud computing, machine learning, deep learning, pattern recognition, and computer vision
+
+</details>
+
+## Leadership & problem solving
+
+- Solved **290+ DSA problems** across LeetCode, Coding Ninjas, and GeeksforGeeks, with a focus on understanding trade-offs, complexity, and edge cases—not just memorizing solutions.
+- Participated in **8+ hackathons and technical competitions**, often leading team planning and task allocation; earned multiple Top 5 and podium finishes.
+- Served as **Class Representative for three consecutive years**, coordinating students, faculty, and placement teams.
+- Delivered college presentations and coordinated campus activities, building communication, public-speaking, and stakeholder-management skills.
+
+## Current focus
+
+Backend architecture · System design · Reliable RAG and agent workflows · Retrieval evaluation · Data systems · Cloud-native development
+
+## GitHub activity
+
+Live cards below are generated from public GitHub activity. The stats card shows total public commits rather than only the current year; GitHub's profile contribution calendar remains the source of truth.
 
 <p align="center">
-<img src="https://img.shields.io/badge/RAG_%26_Retrieval-0e75b6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLM_Agents-6f42c1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Backend_Systems-2496ED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Distributed_Systems-DC382D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vector_Databases-009688?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Responsible_AI-fb8c00?style=for-the-badge" />
-</p>
-
-<br>
-
-## 🚀 Featured Projects
-
-**🧠 [DocuMind](https://github.com/whoankitchauhan)** — a modular RAG system for document intelligence: ingestion, chunking, FAISS-based semantic retrieval, and conversational memory, built to support agentic workflows and tool calling.
-<br>`Python` `FastAPI` `FAISS`
-
-**🔗 [LinkForge](https://github.com/whoankitchauhan)** — a distributed link-management platform with Redis caching, RabbitMQ-driven async analytics, and full observability via Prometheus and Grafana.
-<br>`Node.js` `PostgreSQL` `Redis` `RabbitMQ`
-
-**⚡ [CacheCore](https://github.com/whoankitchauhan)** — a concurrent in-memory key-value store built from scratch, with O(1) average GET/SET, LRU eviction, and TTL expiry, benchmarked under concurrent load.
-<br>`C++` `STL` `Concurrency`
-
-<br>
-
-## 🛠️ Tech Stack
-
-<p align="center">
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=whoankitchauhan&theme=github_dark" height="200" alt="GitHub stats, including total public commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=whoankitchauhan&theme=github_dark" height="200" alt="Languages used across public repositories" />
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://streak-stats.demolab.com?user=whoankitchauhan&hide_border=true&theme=tokyonight" width="65%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
-
-<br>
-
-## 📌 At a Glance
-
-<p align="center">
-<img src="https://img.shields.io/badge/CGPA-9.49%2F10-success?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DSA-230%2B_Problems-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-<img src="https://img.shields.io/badge/Hackathons-SIH_2026_%7C_GeekVerse_Top_60-blueviolet?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Research-Under_Review_%40_Springer_Nature-blue?style=for-the-badge" />
-</p>
-
-<br>
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=whoankitchauhan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whoankitchauhan&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=whoankitchauhan&theme=github_dark" width="100%" alt="GitHub profile contribution activity" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=whoankitchauhan&hide_border=true&theme=tokyonight" width="60%" />
+  <img src="https://raw.githubusercontent.com/whoankitchauhan/whoankitchauhan/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake following my GitHub contribution graph" />
 </p>
 
-<br>
+The contribution snake is generated daily by [GitHub Actions](.github/workflows/snake.yml). After the workflow's first successful run, its SVG is published to the `output` branch.
 
-## 🏆 GitHub Trophies
+## Let’s connect
+
+If you’re building thoughtful software at the intersection of **backend systems, applied AI, and real-world product needs**, I’d be glad to connect.
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=whoankitchauhan&theme=tokyonight&no-frame=true&margin-w=8&column=7" />
+  <a href="mailto:cse.ankitchauhan@gmail.com"><img src="https://img.shields.io/badge/Email-cse.ankitchauhan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ankit Chauhan" /></a>
+  <a href="https://www.linkedin.com/in/workankitchauhan"><img src="https://img.shields.io/badge/LinkedIn-workankitchauhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Ankit Chauhan on LinkedIn" /></a>
+  <a href="https://github.com/whoankitchauhan"><img src="https://img.shields.io/badge/GitHub-whoankitchauhan-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ankit Chauhan on GitHub" /></a>
 </p>
 
-<br>
-
-## 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=whoankitchauhan&theme=tokyo-night&hide_border=true" width="95%" />
-</p>
-
-<br>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/whoankitchauhan/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="95%" />
-</p>
-
-<br>
-
-## 🌱 Currently Exploring
-
-<p align="center">
-<img src="https://img.shields.io/badge/Agentic_Workflows-black?style=flat-square" />
-<img src="https://img.shields.io/badge/Tool_Calling_%26_Evaluation-black?style=flat-square" />
-<img src="https://img.shields.io/badge/Distributed_Systems_at_Scale-black?style=flat-square" />
-<img src="https://img.shields.io/badge/Cloud_Native_Deployment-black?style=flat-square" />
-</p>
-
-<br>
-
-## 🤝 Let's Connect
-
-<p align="center">
-<a href="mailto:cse.ankitchauhan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/whoankitchauhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/u/whoankitchauhan/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-</p>
-
-<p align="center"><i>Build. Break. Understand. Improve.</i></p>
+<p align="center"><sub>Depth over buzzwords. Implementation over claims. Keep learning, keep building.</sub></p>
