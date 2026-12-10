@@ -1,0 +1,28 @@
+name: Refresh profile cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read GitHub and LeetCode activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/profile.py
+      - name: Publish changed cards
+        run: |
+          git add assets/github.svg assets/leetcode.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh GitHub and LeetCode activity'
+            git push
+          fi
