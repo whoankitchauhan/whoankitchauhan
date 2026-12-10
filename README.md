@@ -44,6 +44,8 @@ My route into engineering went through a computer science diploma, fintech APIs 
 
 The grid shows my last 26 weeks of contributions. **Active days** counts distinct days with contributions; **current streak** counts consecutive days and stays open until today ends (UTC). Language totals count non-fork public repositories by their primary language.
 
+Both activity cards are refreshed daily by GitHub Actions, so the numbers stay current without requiring a browser-side API call.
+
 <a id="problem-solving"></a>
 
 ## 🔥 Problem solving

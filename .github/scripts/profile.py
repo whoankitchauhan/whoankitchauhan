@@ -1,7 +1,9 @@
 """Refresh the profile's two local SVGs. Only the Python standard library is required."""
 import json
 import os
+import time
 import urllib.request
+from urllib.error import URLError
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -13,7 +15,7 @@ BG, INK, DIM = "#101329", "#f5f5ff", "#bec2dd"
 CYAN, PINK, YELLOW, LILAC = "#62f5ed", "#ff83c1", "#ffd879", "#af9dff"
 
 
-def fetch(url, payload=None, github=False):
+def fetch(url, payload=None, github=False, retries=3):
     headers = {"User-Agent": "ankit-profile", "Accept": "application/json"}
     if github:
         headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
@@ -22,8 +24,40 @@ def fetch(url, payload=None, github=False):
         headers["Content-Type"] = "application/json"
         data = json.dumps(payload).encode()
     request = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return json.load(response)
+    for attempt in range(retries):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except (URLError, TimeoutError, json.JSONDecodeError):
+            if attempt == retries - 1:
+                raise
+            time.sleep(2 ** attempt)
+
+
+def leetcode_data():
+    endpoints = [
+        f"https://leetcode-api-pied.vercel.app/user/{USER}",
+        f"https://alfa-leetcode-api.onrender.com/{USER}/solved",
+    ]
+    errors = []
+    for url in endpoints:
+        try:
+            data = fetch(url)
+            if "submitStats" in data:
+                counts = {
+                    item["difficulty"]: item["count"]
+                    for item in data["submitStats"]["acSubmissionNum"]
+                }
+                data = {
+                    "easySolved": counts["Easy"],
+                    "mediumSolved": counts["Medium"],
+                    "hardSolved": counts["Hard"],
+                    "solvedProblem": counts["All"],
+                }
+            return data
+        except (URLError, TimeoutError, json.JSONDecodeError, KeyError, TypeError, ValueError) as error:
+            errors.append(f"{url}: {error}")
+    raise RuntimeError("Unable to fetch LeetCode activity; " + " | ".join(errors))
 
 
 def calendar(start, today):
@@ -132,7 +166,7 @@ def refresh():
     languages = Counter(r["language"] for r in repos if r["language"])
     card = github_card(start, today, calendar(start, today), user["public_repos"], len(repos), languages)
     (ASSETS/"github.svg").write_text(card)
-    data = fetch(f"https://alfa-leetcode-api.onrender.com/{USER}/solved")
+    data = leetcode_data()
     (ASSETS/"leetcode.svg").write_text(leetcode_card(today, data))
 
 
